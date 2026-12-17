@@ -1,0 +1,6 @@
+{
+  "name": "AR Measure Studio",
+  "description": "Precision 3D augmented reality measurement studio with real-world distance, area, angle, and height tools plus complete native iOS (Swift 6 / ARKit) and Android (Kotlin / ARCore) production codebases.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
